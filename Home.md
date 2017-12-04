@@ -10,6 +10,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
   * [Public Testnet Endpoints](Testnet%3A%20Public#public-testnet-endpoints)
   * [Connecting Local EOSD with Public Testnet](Testnet%3A%20Public#connecting-local-eosd-with-public-testnet)
   * [Connecting Local EOSC with Public Testnet](Testnet%3A%20Public#connecting-local-eosc-with-public-testnet)
+  * [Testnet Accounts](Testnet%3A%20Public#accounts-on-testnet)
   * [External Links](Testnet%3A%20Public#external-links)
 - [Programs & Tools](Programs-&-Tools)
   * [eosd](Programs-&-Tools#eosd)
