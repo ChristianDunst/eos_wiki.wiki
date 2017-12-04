@@ -1,5 +1,3 @@
-# Command Reference
-
 ## eosc command
 
 | Action | Syntax | Example |
