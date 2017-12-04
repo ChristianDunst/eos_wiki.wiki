@@ -1,5 +1,13 @@
 # Public Testnet: Dawn 2.0
 
+* [Overview](#overview)
+* [Differences between Testnet and Mainnet](#differences-between-testnet-and-mainnet)
+* [Nodes](#nodes)
+* [Public Testnet Endpoints](#public-testnet-endpoints)
+* [Connecting Local EOSD with Public Testnet](#connecting-local-eosd-with-public-testnet)
+* [Connecting Local EOSC with Public Testnet](#connecting-local-eosc-with-public-testnet)
+* [External Links](#external-links)
+
 ## Overview
 The Public Testnet exists to support developers and testers who are already working with their own standalone (private) testnet and who want to test their code on a public net, but without the issues and restrictions of working on a public production net ("mainnet").
 
