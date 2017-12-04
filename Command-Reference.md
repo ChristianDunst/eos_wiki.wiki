@@ -9,10 +9,10 @@
 | Connect to node | $ eosc -H {node} -p {port} | [View](#connect-to-node) |
 | Query blockchain state | $ eosc get info | [View](#query-blockchain-state) |
 | Get transaction by id | $ eosc get transaction ${transaction_id} | [View](#get-transaction-by-transaction_id) |
-| Get transactions by account | $ eosc get transaction ${account} | [View](#get-transactions-by-account) |
+| Get transactions by account | $ eosc get transaction ${account} | [View](#get-transaction-by-account) |
 | Transfer EOS | $ eosc transfer ${from_account} ${to_account} ${quantity} | [View](#transfer-eos) |
 | Wallet - Create wallet | $ eosc wallet create {-n} ${wallet_name} | [View](#create-wallet) |
-| Wallet - List wallets | $ eosc wallet list | [View](#list-wallet) |
+| Wallet - List wallets | $ eosc wallet list | [View](#list-wallets) |
 | Wallet - Import key | $ eosc wallet import ${key} | [View](#import-key-to-wallet) |
 | Wallet - List keys| $ eosc wallet keys | [View](#list-wallet-keys) |
 | Wallet - Lock | $ eosc wallet lock -n ${wallet_name} | [View](#lock-wallet) |
