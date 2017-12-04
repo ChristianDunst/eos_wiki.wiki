@@ -5,7 +5,7 @@
 | Action | Syntax | Example |
 |--|--|--|
 | Get ALL commands | $ eosc | [View](#all-command) |
-| Get ALL subcommands | $ eosc ${command} | [View](#all-sub-command)
+| Get ALL subcommands | $ eosc ${command} | [View](#all-subcommand) |
 | Connect to node | $ eosc -H {node} -p {port} | [View](#connect-to-node) |
 | Query blockchain state | $ eosc get info | [View](#query-blockchain-state) |
 | Get transaction by id | $ eosc get transaction ${transaction_id} | [View](#get-transaction-by-transaction-id) |
