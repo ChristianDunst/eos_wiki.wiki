@@ -17,7 +17,7 @@
 
 You'll learn how to create and manage wallets, their keys and then use this wallet to interact with the blockchain through `eosc`. 
 
-**Reference guide:** [eos-walletd](https://github.com/EOSIO/privatewiki/blob/master/CLI%20Wallet.md)
+**Reference guide:** [eos-walletd](CLI%20Wallet)
 
 #### Who this Tutorial is For
 

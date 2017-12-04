@@ -129,7 +129,7 @@ By means of confirmation, you should see the transaction in transaction history 
 
 ## 2 Smart Contract Files 
 
-To keep things simple we have created a tool called **[eoscpp](Tools.md#eoscpp)**  which can be used to bootstrap a new contract. The eoscpp tool will create the 3 smart contract files with the basic skeleton for you to get started.
+To keep things simple we have created a tool called **[eoscpp](Tools#eoscpp)**  which can be used to bootstrap a new contract. The eoscpp too will create the 3 smart contract files with the basic skeleton for you to get started.
 
 ```base
 $ eoscpp -n ${contract}
@@ -297,7 +297,7 @@ Before getting started with an EOS Smart Contract be sure to do all the followin
 
 **Build the latest built**
 
-Make sure you have the latest built in your enviornment, you will need that in order to access `eoscpp` and `eosc`, the tools that are necessary for you to get started. Instructions on getting the latest built can be found in the [Environment](Environment.md) section.
+Make sure you have the latest built in your enviornment, you will need that in order to access `eoscpp` and `eosc`, the tools that are necessary for you to get started. Instructions on getting the latest built can be found in the [Environment](Environment) section.
 
 Once you have the latest eosio/eos code installed, make sure that ${CMAKE_INSTALL_PREFIX}/bin is in your path, or you will have to install it by running the following command.
 
@@ -314,7 +314,7 @@ You can connect to a node using the command
 $ eosc -H ${node_ip} -p ${port_num}
 ```
 
-*node_ip* can be a private node's IP of you can connect to the public testnet using public nodes ip [here](Testnet%3A%20Public.md#nodes).
+*node_ip* can be a private node's IP of you can connect to the public testnet using public nodes ip [here](Testnet%3A%20Public#nodes).
 
 *port_num* is either 8888 or 8889, depending on the configuration.
 
@@ -324,9 +324,9 @@ In order to deploy a contract to the blockchain you will need an account created
 
 If you hold EOS Tokens already you should have an account on the public testnet. If you need to create a new account for testing, please follow the instructions below:
 
-- [Create a wallet](https://github.com/EOSIO/privatewiki/blob/master/Tutorials.md#11-creating-and-managing-wallets)
-- [Create an account](https://github.com/EOSIO/privatewiki/blob/master/Tutorials.md#14-creating-an-account)
-- [Import your account in the wallet created](Tutorials.md#12-generating-and-importing-eos-keys)
+- [Create a wallet](Tutorials#11-creating-and-managing-wallets)
+- [Create an account](Tutorials#14-creating-an-account)
+- [Import your account in the wallet created](Tutorials#12-generating-and-importing-eos-keys)
 
 
 ## 4. Interacting with Smart Contract Examples
@@ -1114,7 +1114,7 @@ When you are creating your smart contract for the first time, it is recommended 
 The concept is the same, so for the following guide, debugging on the private testnet will be covered.
 
 
-If you haven't set up your own local eosd, please follow the [setup guide](Environment.md). By default, your local eosd will just run in a private testnet unless you modify the config.ini file to connect with public testnet (or official testnet) nodes as described in the following [guide](Testnet%3A%20Public.md).
+If you haven't set up your own local eosd, please follow the [setup guide](Environment). By default, your local eosd will just run in a private testnet unless you modify the config.ini file to connect with public testnet (or official testnet) nodes as described in the following [guide](Testnet%3A%20Public).
 
 ### 8.1. Method
 The main method used to debug smart contract is **Caveman Debugging**, where we utilize the printing functionality to inspect the value of a variable and check the flow of the contract. Printing in smart contract can be done through the Print API ([C](https://github.com/EOSIO/eos/blob/master/contracts/eoslib/print.h) and [C++](https://github.com/EOSIO/eos/blob/master/contracts/eoslib/print.hpp)). The C++ API is the wrapper for C API, so most often we will just use the C++ API.
