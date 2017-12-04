@@ -6,8 +6,7 @@
 * [Public Testnet Endpoints](#public-testnet-endpoints)
 * [Connecting Local EOSD with Public Testnet](#connecting-local-eosd-with-public-testnet)
 * [Connecting Local EOSC with Public Testnet](#connecting-local-eosc-with-public-testnet)
-* [Accessing Your Account with EOS Claim Key]()
-* [Apply for Faucet Account]()
+* [Testnet Accounts](#accounts-on-testnet)
 * [External Links](#external-links)
 
 ## Overview
@@ -58,16 +57,17 @@ You can connect your local eosc with public testnet by using the http endpoint a
 ```bash
 $ eosc -H ${http_endpoint} -p 80 ${options} ${subcommand}
 ```
+# Accounts on Testnet
 
-# Import
+## I have a key in the testnet genesis block
 
-If you are included in the testnet genesis block, you're pretty much golden, you'll need to do the following
+You're golden, just 
 
-1. An `eos-walletd` binary (See (Local Environment)[https://github.com/EOSIO/eos/wiki/Local-Environment])
-2. Connect to (Public Testnet)[https://github.com/EOSIO/eos/wiki/Testnet:-Public
-3. [Import your private key](https://github.com/EOSIO/eos/wiki/Command%20Reference#import-key-to-wallet) with `eosc` (the one from the keypair that was registered)
+1. An `eos-walletd` binary from recent `eosd` build ( (Local Environment)[https://github.com/EOSIO/eos/wiki/Local-Environment])
+2. Connect to (Public Testnet)[https://github.com/EOSIO/eos/wiki/Testnet:-Public] 
+3. [Import your private key](https://github.com/EOSIO/eos/wiki/Command%20Reference#import-key-to-wallet) with `eosc`
 
-_NOTE: NEED TO CHANGE THIS, DOES NOT WORK_
+_NOTE: NEED TO CHANGE THIS, CMD DOES NOT RETURN RESULTS_
 Usernames in genesis are generated from based on the entry's line number in snapshot, and easy way to learn your username is with `eosc get accounts`. Once you've done all of the above, run the following command from your `/build/programs/eosc` directory
 
 ```bash
@@ -76,7 +76,7 @@ $ ./eosc -H ${http_endpoint} -p 80 get accounts ${your_eos_public_key}`
 
 This will return username associated to your public key. 
 
-# Apply for Account Through Faucet
+## I do not have a key in the testnet genesis block
 
 If you do not have a genesis allocation, (please apply for an account)[] through the faucet
 
