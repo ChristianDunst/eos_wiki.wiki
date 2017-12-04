@@ -1,5 +1,3 @@
-# Accounts & Permissions
-
 - [1. Wallets](#1-wallets)
 - [2. Accounts](#2-accounts)
 - [3. Authorities and Permissions](#3-authorities-and-permissions)
