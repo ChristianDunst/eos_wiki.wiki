@@ -67,16 +67,6 @@ You're golden, instructions below
 2. Connect to [Public Testnet](https://github.com/EOSIO/eos/wiki/Testnet:-Public])
 3. [Import your private key](https://github.com/EOSIO/eos/wiki/Command%20Reference#import-key-to-wallet) with `eosc`
 
-_NOTE: NEED TO CHANGE THIS, CMD DOES NOT RETURN RESULTS_
-Usernames in genesis are generated from based on the entry's line number in snapshot, and easy way to learn your username is with `eosc get accounts`. Once you've done all of the above, run the following command from your `/build/programs/eosc` directory
-
-```bash
-$ cd /path/to/eos/build/programs/eosc
-$ ./eosc -H ${http_endpoint} -p 80 get accounts ${your_eos_public_key}`
-```
-
-This will return username associated to your public key. 
-
 ## I DO NOT Have a Key in the Testnet Genesis Block
 
 If you do not have a genesis allocation, [please apply for an account](https://goo.gl/forms/ileHa9h6E7MLLgey1) through the faucet
