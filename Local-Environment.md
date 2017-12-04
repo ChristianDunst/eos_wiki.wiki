@@ -453,8 +453,6 @@ When running `eosd` you should get log messages similar to below. It means the b
 
 ## 5. Troubleshooting Guide
 
-### 5.1. Problem
-You get an error such as `St9exception: content of memory does not match data expected by executable` when trying to start `eosd`
+*You get an error such as `St9exception: content of memory does not match data expected by executable` when trying to start `eosd`*
 
-### 5.2. Solution
 Try restarting `eosd` with `--resync`
