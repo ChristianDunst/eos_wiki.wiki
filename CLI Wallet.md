@@ -1,9 +1,9 @@
 # CLI Wallet
 
-- [1. Overview](https://github.com/EOSIO/privatewiki/blob/master/CLI%20Wallet.md#1-overview)
-- [2. Purpose](https://github.com/EOSIO/privatewiki/blob/master/CLI%20Wallet.md#2-purpose)
-- [3. How to run the Wallet](https://github.com/EOSIO/privatewiki/blob/master/CLI%20Wallet.md#3-how-to-run-the-wallet)
-- [4. Available Commands](https://github.com/EOSIO/privatewiki/blob/master/CLI%20Wallet.md#4-available-commands)
+- [1. Overview](#1-overview)
+- [2. Purpose](#2-purpose)
+- [3. How to run the Wallet](#3-how-to-run-the-wallet)
+- [4. Available Commands](#4-available-commands)
 
 ## 1. Overview
 
