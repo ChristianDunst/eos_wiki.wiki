@@ -1,3 +1,4 @@
+## Other Resources 
 - [EOS.IO Official Website](http://eos.io)
 - [Blog](https://steemit.com/@eosio)
 - [White Paper](https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md/)
