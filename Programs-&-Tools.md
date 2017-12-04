@@ -1,10 +1,10 @@
-* Programs
+* (Programs)[#programs]
     * [eosd](#eosd)
     * [eosc](#eosc)
     * [eos-walletd](#eos-walletd)
     * [launcher](#launcher)
     * [snapshot](#snapshot)
-* Tools
+* (Tools)[#tools]
     * [eoscpp](#eoscpp)
 
 ## Programs
