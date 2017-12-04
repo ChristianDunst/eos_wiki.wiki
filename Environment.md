@@ -7,7 +7,7 @@
     + [2.1.2 MacOS Sierra](#212-macos-sierra)
   - [2.2 Manual build script](#22-manual-build-script)
     + [2.2.1 Building from source code](#221-building-from-source-code)
-    + [2.2.2 Ubuntu 16.10](#222-ubuntu-1610)
+    + [2.2.2 Ubuntu 16.10](#222-clean-install-ubuntu-1610)
     + [2.2.3 MacOS Sierra 10.12.6](#223-macos-sierra-10126)
 * [3 Docker](#3-docker)
   - [3.1 Install Dependencies](#31-install-dependencies)
