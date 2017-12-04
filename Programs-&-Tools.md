@@ -1,19 +1,19 @@
-# Programs
+* Programs
+    * [eosd](#eosd)
+    * [eosc](#eosc)
+    * [eos-walletd](#eos-walletd)
+    * [launcher](#launcher)
+    * [snapshot](#snapshot)
+* Tools
+    * [eoscpp](#eoscpp)
 
-* [eosd](#eosd)
-* [eosc](#eosc)
-* [eos-walletd](#eos-walletd)
-* [launcher](#launcher)
-* [snapshot](#snapshot)
-* [eoscpp](#eoscpp)
+## Programs
 
-
-
-## eosd
+### eosd
 
 The core EOS daemon that can be configured with plugins to run a node. Example uses are block production, dedicated API endpoints and local development. 
 
-## eosc
+### eosc
 
 `eosc` is a command line tool that interfaces with the REST api exposed by `eosd`. In order to use `eosc` you will need to have the end point (IP address and port number) to an `eosd` instance and also configure `eosc` to load the 'eosio::chain_api_plugin'. eosc contains documentation for all of its commands. For a list of all commands known to eosc, simply run it with no arguments:
 
@@ -77,17 +77,19 @@ Options:
 
 An EOS wallet daemon that loads wallet related plugins, such as the HTTP interface and RPC API
 
-## launcher
+### launcher
 
 The launcher application simplifies the distribution of multiple eosd nodes across a LAN or a wider network. It can be configured via CLI to compose per-node configuration files, distribute these files securely amongst the peer hosts and then start up the multiple instances of eosd.
 
-## snapshot
+### snapshot
 
 A submodule referencing `EOSIO/genesis` repository that contains a nodejs application for generating a snapshot from crowdsale contract, a web GUI for configuring a genesis block and other genesis related tools. 
 
-## eoscpp
+## Tools
 
-### Using eoscpp to generate the ABI specification file
+### eoscpp
+
+#### Using eoscpp to generate the ABI specification file
 
 **eoscpp** can generate the ABI specification file by inspecting the content of types declared in the contract source code.
 
@@ -111,9 +113,9 @@ Generated abi.json ...
 Generated types.gen.hpp ...
 ```
 
-### Examples
+#### Examples
 
-### Declaring an action
+#### Declaring an action
 ```base
 #include <eoslib/types.hpp>
 #include <eoslib/string.hpp>
@@ -256,7 +258,7 @@ struct my_new_table {
 }
 ```
 
-### Declaring a table and an action that use the same struct.
+#### Declaring a table and an action that use the same struct.
 ```base
 #include <eoslib/types.hpp>
 #include <eoslib/string.hpp>
@@ -348,7 +350,7 @@ struct action_one : simple_alias {
 }
 ```
 
-### Using the generated serialization/deserialization functions
+#### Using the generated serialization/deserialization functions
 ```base
 #include <eoslib/types.hpp>
 #include <eoslib/string.hpp>
@@ -392,7 +394,7 @@ void apply( uint64_t code, uint64_t action ) {
 eosc push message mycontract testaction '{"u32":"1000", "cplx":{"u64":"472", "str":"hello", "bytes":"B0CA", "pub":"EOS8CY2pCW5THmzvPTgEh5WLEAxgpVFXaPogPvgvVpVWCYMRdzmwx", "simple":{"u32":"164","s16":"small-string"}}}' -S mycontract
 ```
 
-### Will produce the following output in eosd console
+#### Will produce the following output in eosd console
 ```base
 test_action content
 u32:[1000]
