@@ -78,7 +78,7 @@ This will return username associated to your public key.
 
 ## I do not have a key in the testnet genesis block
 
-If you do not have a genesis allocation, (please apply for an account)[] through the faucet
+If you do not have a genesis allocation, [please apply for an account](https://goo.gl/forms/ileHa9h6E7MLLgey1) through the faucet
 
 ## External Links
 ### Wallets
