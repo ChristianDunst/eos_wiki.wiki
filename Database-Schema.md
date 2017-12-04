@@ -1,5 +1,3 @@
-# Database Schema
-
 - [1. Primary Schema Relationships](#1-primary-schema-relationships)
 - [2. Blocks](#2-blocks)
 - [3. Transactions](#3-transaction)
