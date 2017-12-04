@@ -59,7 +59,7 @@ $ eosc -H ${http_endpoint} -p 80 ${options} ${subcommand}
 ```
 # Accounts on Testnet
 
-## I have a key in the testnet genesis block
+## I Have a Key in the Testnet Genesis Block
 
 You're golden, just 
 
@@ -76,7 +76,7 @@ $ ./eosc -H ${http_endpoint} -p 80 get accounts ${your_eos_public_key}`
 
 This will return username associated to your public key. 
 
-## I do not have a key in the testnet genesis block
+## I DO NOT Have a Key in the Testnet Genesis Block
 
 If you do not have a genesis allocation, [please apply for an account](https://goo.gl/forms/ileHa9h6E7MLLgey1) through the faucet
 
