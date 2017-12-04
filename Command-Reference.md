@@ -268,7 +268,7 @@ Without password imported keys will not be retrievable.
 ```
 
 ### List wallets
-The list wallet command will list all wallet with status of each wallet, the * symbol indicates that the wallet is currently unlock.
+The list wallet command will list all wallet with status of each wallet, the * symbol indicates that the wallet is currently unlocked.
 ```base
 $ eosc wallet list
 Wallets:
@@ -279,7 +279,7 @@ Wallets:
 ```
 
 ### Import key to wallet
-Note: If you do not hold an account key, you will need to use the create account command to first create account keys
+Note: If you do not hold an account key, you will need to use the create account command to first create account keys.
 ```base
 $ eosc wallet import 5KQwrPbwdL6PhXujxW37FSSQZ1JiwsST4cqQzDeyXtP79zkvFD3
 imported private key for: EOS6MRyAjQq8ud7hVNYcfnVPJqcVpscN5So8BhtHuGYqET5GDW5CV
