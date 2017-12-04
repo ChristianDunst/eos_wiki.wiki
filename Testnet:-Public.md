@@ -44,7 +44,7 @@ $ curl testnet1.eos.io/v1/chain/get_info
 In order to connect your local eosd to the public testnet, ensure your machine's clock is accurate and you need to modify your `config.ini` as the following:
 - Add `p2p-peer-address` field with one of the valid public testnet p2p endpoint
 ```
-p2p-peer-address = ${P2P_ENDPOINT}
+p2p-peer-address = ${p2p_endpoint}
 ```
 - Modify `block-interval-seconds` to match the testnet, which is 2. Otherwise, your local eosd node won't be able to sync with the public testnet.
 ```
@@ -54,7 +54,7 @@ block-interval-seconds = 2
 ## Connecting Local EOSC with Public Testnet
 You can connect your local eosc with public testnet by using the http endpoint as the hostname and port 80:
 ```bash
-$ eosc -H ${HTTP_ENDPOINT} -p 80 ${OPTIONS} ${SUBCOMMAND}
+$ eosc -H ${http_endpoint} -p 80 ${options} ${subcommand}
 ```
 
 
