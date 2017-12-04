@@ -63,8 +63,8 @@ $ eosc -H ${http_endpoint} -p 80 ${options} ${subcommand}
 
 You're golden, just 
 
-1. An `eos-walletd` binary from recent `eosd` build ( (Local Environment)[https://github.com/EOSIO/eos/wiki/Local-Environment])
-2. Connect to (Public Testnet)[https://github.com/EOSIO/eos/wiki/Testnet:-Public] 
+1. An `eos-walletd` binary from recent `eosd` build, see [Local Environment](https://github.com/EOSIO/eos/wiki/Local-Environment)
+2. Connect to [Public Testnet](https://github.com/EOSIO/eos/wiki/Testnet:-Public])
 3. [Import your private key](https://github.com/EOSIO/eos/wiki/Command%20Reference#import-key-to-wallet) with `eosc`
 
 _NOTE: NEED TO CHANGE THIS, CMD DOES NOT RETURN RESULTS_
