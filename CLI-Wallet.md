@@ -1,5 +1,3 @@
-# CLI Wallet
-
 - [1. Overview](#1-overview)
 - [2. Purpose](#2-purpose)
 - [3. How to run the Wallet](#3-how-to-run-the-wallet)
