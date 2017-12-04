@@ -1,5 +1,3 @@
-# Environment
-
 * [1 Getting the code](#1-getting-the-code)
 * [2 Building EOS](#2-building-eos)
   - [2.1 Automated build script](#21-automated-build-script)
