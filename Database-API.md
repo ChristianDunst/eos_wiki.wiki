@@ -1,4 +1,3 @@
-# **Database API**
 APIs that store and retrieve data on the blockchain EOS.IO
 
 ![enter image description here](https://eosio.github.io/eos/group__database.png)
