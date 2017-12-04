@@ -8,7 +8,7 @@
 
 ## 1. Primary Schema Relationships
 
-The following diagram shows the primary schemas for each collection in the database: [Block](#blocks), [Transaction](#transactions-collection), [Message](#messages-collection), and [Account](#accounts-collection).  To increase performance of reads/queries and reduce overall storage requirements, we have chosen to not denormalize and nest these different entities to show relationships.  This shows the primary key for each collection document and any foreign keys as well.
+The following diagram shows the primary schemas for each collection in the database: [Block](#2-blocks), [Transaction](#3-transaction), [Message](#4-message), and [Account](#5-accounts-collection).  To increase performance of reads/queries and reduce overall storage requirements, we have chosen to not denormalize and nest these different entities to show relationships.  This shows the primary key for each collection document and any foreign keys as well.
 
 ![EOS Database Schema Diagram (Dawn 2.0)](assets/database_schema-diagram.png?raw=true)
 

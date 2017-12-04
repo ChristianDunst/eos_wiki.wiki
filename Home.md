@@ -4,8 +4,8 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
 **Wiki Navigation**
 
 - [Glossary](Glossary)
-- [Public Testnet: Dawn 2.X](Testnet%3A%20Public)
-  * [Overview](Public#overview)
+- [Public Testnet: Dawn 2.0](Testnet%3A%20Public)
+  * [Overview](Testnet%3A%20Public#overview)
   * [Nodes](Testnet%3A%20Public#nodes)
   * [Public Testnet Endpoints](Testnet%3A%20Public#public-testnet-endpoints)
   * [Connecting Local EOSD with Public Testnet](Testnet%3A%20Public#connecting-local-eosd-with-public-testnet)
@@ -36,7 +36,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
 - [Database Schema](Database%20Schema)
   * [Primary Schema Relationships](Database%20Schema#1-primary-schema-relationships)
   * [Blocks](Database%20Schema#2-blocks)
-  * [Transactions](Database%20Schema#3-transactions-collection)
+  * [Transactions](Database%20Schema#3-transaction)
   * [Messages](Database%20Schema#4-messages-collection)
   * [Accounts](Database%20Schema#5-accounts-collection)
 - [Database API](Database%20API)
