@@ -37,7 +37,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
   * [Primary Schema Relationships](Database%20Schema#1-primary-schema-relationships)
   * [Blocks](Database%20Schema#2-blocks)
   * [Transactions](Database%20Schema#3-transaction)
-  * [Messages](Database%20Schema#4-messages-collection)
+  * [Messages](Database%20Schema#4-message)
   * [Accounts](Database%20Schema#5-accounts-collection)
 - [Database API](Database%20API)
   * [Overview](Database%20API#1-overview)
