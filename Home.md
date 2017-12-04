@@ -18,7 +18,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
   * [launcher](Programs-&-Tools#launcher)
   * [snapshot](Programs-&-Tools#snapshot)
   * [eoscpp](Programs-&-Tools#eoscpp)
-- [Environment](Local-Environment)
+- [Local Environment](Local-Environment)
   * [Getting the code](Local-Environment#1-getting-the-code)
   * [Building EOS](Local-Environment#2-building-eos)
   * [Docker](Local-Environment#3-docker)
