@@ -128,7 +128,7 @@ EOS comes with a number of programs you can find in `~/eos/build/programs`. They
 * eosd - server-side blockchain node component
 * eosc - command line interface to interact with the blockchain
 * eos-walletd - EOS wallet
-* launcher - application for nodes network composing and deployment; [more on launcher](Testnet%3A%20Private)
+* launcher - application for nodes network composing and deployment; [more on launcher](Testnet%3A%20Private#the-launcher-application)
 
 Manual installation of the dependencies
 
