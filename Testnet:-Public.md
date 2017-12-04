@@ -61,9 +61,9 @@ $ eosc -H ${http_endpoint} -p 80 ${options} ${subcommand}
 
 ## I Have a Key in the Testnet Genesis Block
 
-You're golden, just 
+You're golden, instructions below 
 
-1. An `eos-walletd` binary from recent `eosd` build, see [Local Environment](https://github.com/EOSIO/eos/wiki/Local-Environment)
+1. An `eos-walletd` and `eosc` binary from recent `eosd` build, see [Local Environment](https://github.com/EOSIO/eos/wiki/Local-Environment)
 2. Connect to [Public Testnet](https://github.com/EOSIO/eos/wiki/Testnet:-Public])
 3. [Import your private key](https://github.com/EOSIO/eos/wiki/Command%20Reference#import-key-to-wallet) with `eosc`
 
@@ -71,6 +71,7 @@ _NOTE: NEED TO CHANGE THIS, CMD DOES NOT RETURN RESULTS_
 Usernames in genesis are generated from based on the entry's line number in snapshot, and easy way to learn your username is with `eosc get accounts`. Once you've done all of the above, run the following command from your `/build/programs/eosc` directory
 
 ```bash
+$ cd /path/to/eos/build/programs/eosc
 $ ./eosc -H ${http_endpoint} -p 80 get accounts ${your_eos_public_key}`
 ```
 
