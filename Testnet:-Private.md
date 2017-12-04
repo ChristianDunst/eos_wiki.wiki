@@ -4,9 +4,16 @@ Doing this manually is a tedious task and easily error prone. Fortunately a solu
 
 * [Testnet nodes, networks, and topology](#testnet-nodes-networks-and-topology)
 * [Localhost networks](#localhost-networks)
+  - [Distributed networks](#distributed-networks)
 * [Network Topology](#network-topology)
+  - [Star network](#star-network)
+  - [Mesh network](#mesh-network)
+  - [Custom network shape](#custom-network-shape)
 * [The Launcher Application](#the-launcher-application)
-* [Runtime Artifacts](#runtime-artifacts)
+  - [Running the Launcher application](#running-the-launcher-application)
+  - [Launcher command line arguments](#launcher-command-line-arguments)
+  - [The Generated Multihost Testnet Configuration File](#the-generated-multihost-testnet-configuration-file)
+  - [Runtime Artifacts](#runtime-artifacts)
 
 
 
