@@ -2,6 +2,14 @@ To date, all work done to experiment with the EOS blockchain has been performed 
 
 Doing this manually is a tedious task and easily error prone. Fortunately a solution is provided, in the form of the Launcher application, described below.
 
+* [Testnet nodes, networks, and topology](#testnet-nodes-networks-and-topology)
+* [Localhost networks](#localhost-networks)
+* [Network Topology](#network-topology)
+* [The Launcher Application](#the-launcher-application)
+* [Runtime Artifacts](#runtime-artifacts)
+
+
+
 # Testnet nodes, networks, and topology
 Before getting into the details of the EOS testnet, lets clarify some terms. In this document I use the terms "host" and "machine" fairly interchangeably. A host generally boils down to a single IP address, although in practice it could have more.
 
